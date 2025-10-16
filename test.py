@@ -1,5 +1,6 @@
 def main():
     test = 1
+    print('mr2')
     return test
 
 
