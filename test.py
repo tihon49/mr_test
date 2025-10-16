@@ -5,5 +5,6 @@ def main():
 
 if __name__ == '__main__':
     data = main()
+    print('mr3')
     print(data)
 
